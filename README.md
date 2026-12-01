@@ -40,3 +40,18 @@ On macOS, clicking into an inactive window on a secondary monitor—or holding `
 3. **Bypass Gatekeeper (First Launch):** Because this build is not notarized with a paid Apple Developer certificate, macOS may block it on first open. Run the following in Terminal, or click **Open Anyway** in **System Settings > Privacy & Security**:
    ```bash
    xattr -cr /Applications/CmdFocus.app
+   ```
+4. **Grant Accessibility Permission:** Launch **CmdFocus** and enable it in **System Settings > Privacy & Security > Accessibility** so it can detect pointer coordinates and raise windows.
+
+## Building from Source
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/dayap/CmdFocus.git
+   ```
+2. Open `CmdFocus.xcodeproj` in **Xcode 15+**.
+3. Select **Product > Run** (`⌘R`) to test locally, or **Product > Archive** to export a standalone `.app`.
+
+## License
+
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
